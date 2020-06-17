@@ -2,7 +2,7 @@
 Contributors: MarcDK
 Tags: marctv, cookie, notice, consent
 Requires at least: 5.0
-Tested up to: 5.0
+Tested up to: 5.4.2
 Stable tag: 1.0
 GitHub Plugin URI: mtoensing/cookie-notice-lite
 License: GPLv2 or later
