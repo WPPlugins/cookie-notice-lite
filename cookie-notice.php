@@ -3,7 +3,7 @@
 * Plugin Name: Cookie Notice Lite (Deutsch)
 * Description: Displays a German cookie notice.
 * GitHub Plugin URI: mtoensing/cookie-notice-lite
-* Version:     1.2
+* Version:     1.3
 * Author:      MarcDK
 * Author URI:  https://marc.tv
 * License: GPL v2 or later
@@ -11,8 +11,7 @@
 */
 add_action('wp_footer', 'add_cookie_notice');
 
-function add_cookie_notice()
-{
+function add_cookie_notice() {
     $url = get_privacy_policy_url();
 
     $link = '';
